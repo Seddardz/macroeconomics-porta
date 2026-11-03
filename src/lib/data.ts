@@ -61,7 +61,7 @@ export const courseData: CourseItem[] = [
     s: 'S1',
     date: '2026-10-04',
     url: 'https://archive.org/download/macroeconomics-course-syllabus/Macroeconomics%20Course%20Syllabus.pdf',
-    imageUrl: '/assets/iloveimg-resized/0.jpg'
+    imageUrl: '/assets/iloveimg-resized/v2_00_syllabus.jpg'
   },
   {
     id: 2,
@@ -106,6 +106,18 @@ export const courseData: CourseItem[] = [
     date: '2026-10-28',
     url: 'https://archive.org/download/methods-for-measuring-gross-domestic-product/Methods%20for%20measuring%20Gross%20Domestic%20Product.pdf',
     imageUrl: '/assets/iloveimg-resized/c2-p2.jpg'
+  },
+
+  {
+    id: 8,
+    ty: 'lecture',
+    title: 'Chapter 2 : Business Cycle and Economic Activity Measurement',
+    desc: 'mesuring economic growth , inflation and unemployment.',
+    topic: 'Part 3',
+    s: 'S1',
+    date: '2026-11-03',
+    url: 'https://archive.org/download/chibi_macro_economic_growth_inflation_and_unemployment__measure/chibi_macro_economic_growth_inflation_and_unemployment__measure.pdf',
+    imageUrl: '/assets/iloveimg-resized/c2-p3.jpg'
   },
   // {
   //   id: 5,
