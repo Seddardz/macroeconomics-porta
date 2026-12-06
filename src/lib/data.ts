@@ -154,17 +154,17 @@ export const courseData: CourseItem[] = [
     url: 'https://archive.org/download/td-2-englisg-version/TD2%20englisg%20%20version.pdf',
     imageUrl: '/assets/iloveimg-resized/ps2.jpg'
   },
-  //{
-  //   id: 8,
-  //   ty: 'exercise',
-  //   title: 'Correction — GDP Sheet 2',
-  //   desc: 'Detailed step-by-step solutions to Sheet 2 with methodology reminders for exam prep.',
-  //   topic: 'GDP',
-  //   s: 'S1',
-  //   date: '2026-10-03',
-  //   url: 'https://drive.google.com/file/d/2C_vwx234/view',
-  //   imageUrl: '/assets/lecture-1.jpg'
-  // },
+  {
+    id: 9,
+    ty: 'exercise',
+    title: 'Problem set -3-',
+    desc: 'Chapter 2 : Business Cycle and Economic Activity Measurement',
+    topic: '',
+    s: 'S1',
+    date: '2026-12-06',
+    url: 'https://archive.org/download/problem-set-3_202612/Problem%20set%203.pdf',
+    imageUrl: '/assets/iloveimg-resized/ps3.jpg'
+  },
   // {
   //   id: 9,
   //   ty: 'exercise',
